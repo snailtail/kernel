@@ -20,11 +20,11 @@
     "vite": "^8.3.4"
   },
   "dependencies": {
-    "@joplin/turndown-plugin-gfm": "^1.0.68",
+    "@joplin/turndown-plugin-gfm": "^1.0.71",
     "@simplewebauthn/browser": "14.0.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-router": "^8.4.0",
-    "turndown": "^7.2.4"
+    "react-router": "^8.5.1",
+    "turndown": "^7.2.5"
   }
 }
